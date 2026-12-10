@@ -1,0 +1,11 @@
+# Python 3.10+
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+xgboost>=2.0          # optional: without it the notebook uses sklearn gradient boosting
+nflreadpy>=0.1
+polars>=1.0
+pyarrow>=14
+jupyterlab>=4.0
