@@ -105,4 +105,3 @@ Sections:
 - **Findings:** Availability, Prediction, Translation, Next week, Extensions, Screen.
 - **Slides:** 30 slides. Use the arrow keys, or press F to present. Every number on a slide is read
   from the bundle, and each slide links to the page section it summarizes.
-
