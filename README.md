@@ -42,9 +42,6 @@ pip install -r requirements.txt
 jupyter lab bdb2027_page_build.ipynb
 ```
 
-Run All Cells in one kernel. About 16 GB of RAM and 1–2.5 hours on a laptop.
-The last cells write `data.js` and `combine_report.html` to the data folder and open the report.
-
 ## Notebook sections
 
 | Sections | Content |
