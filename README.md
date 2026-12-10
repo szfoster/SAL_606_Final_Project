@@ -5,6 +5,8 @@ Zach Spaulding · Shaelyn Rix · Jacob Van Duynhoven · Zach Foster
 One notebook builds everything: the data layers, the claims (sections 9–12), the exploratory extensions (13–16) and the screen (17–18), and the
 interactive page. Run it top to bottom; the last two cells write the page and open it.
 
+## Page Link: https://szfoster.github.io/SAL_606_Final_Project/
+
 ## What's in this folder
 
 | File | What it is |
